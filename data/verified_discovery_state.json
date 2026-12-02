@@ -573,8 +573,8 @@
       "reviewed": {
         "1b29d717cd6da36f919baba1": {
           "status": "error",
-          "retry_after": 1796112552.0195408,
-          "updated_at": 1796090952.019542
+          "retry_after": 1796200420.549499,
+          "updated_at": 1796178820.5495002
         }
       }
     },
@@ -1365,7 +1365,7 @@
     "clip_01M4D6GC1SAQ1AEC0BH8741017": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090400.2702332,
+      "updated_at": 1796178277.811772,
       "evidence": {
         "scanned_seconds": 29.2053125,
         "scan_offset": 70.8,
@@ -1430,7 +1430,7 @@
     "clip_01M2NX1GAFQBRYQY4HP4AX0EG9": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090424.19762,
+      "updated_at": 1796178303.623501,
       "evidence": {
         "scanned_seconds": 33.6213125,
         "scan_offset": 4.512062500000006,
@@ -1475,7 +1475,7 @@
     "clip_01M4DD0RFZD4ZF8QF93KRHEX3H": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090446.0342839,
+      "updated_at": 1796178324.666822,
       "evidence": {
         "scanned_seconds": 35.0,
         "scan_offset": 15.011937499999995,
@@ -1520,7 +1520,7 @@
     "clip_01M4A7J2PPC76YHPG5XVD8NPXJ": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090466.9603508,
+      "updated_at": 1796178345.5820904,
       "evidence": {
         "scanned_seconds": 35.0,
         "scan_offset": 23.021,
@@ -1565,7 +1565,7 @@
     "clip_01M4CC0YWHTSY55G7SK7S4WS36": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090489.0993187,
+      "updated_at": 1796178366.2742085,
       "evidence": {
         "scanned_seconds": 33.003125,
         "scan_offset": 5.0177499999999995,
@@ -1610,7 +1610,7 @@
     "clip_01M4BCSK75BP1CC204ENP65NA9": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090512.6141407,
+      "updated_at": 1796178389.7110877,
       "evidence": {
         "scanned_seconds": 34.5813125,
         "scan_offset": 46.722624999999994,
@@ -1655,7 +1655,7 @@
     "clip_01M4CS22TD2A02H7A87QBCRQTC": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090536.5396607,
+      "updated_at": 1796178413.0608609,
       "evidence": {
         "scanned_seconds": 32.9026875,
         "scan_offset": 5.789937500000001,
@@ -1700,7 +1700,7 @@
     "clip_01M4D58C74JAHAG8Y2M7H31TGG": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090559.5341787,
+      "updated_at": 1796178435.7686348,
       "evidence": {
         "scanned_seconds": 33.344,
         "scan_offset": 58.51199999999999,
@@ -1765,7 +1765,7 @@
     "clip_01M25W70PRN46ZTKD2FRN1N7VP": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090581.1926985,
+      "updated_at": 1796178457.1005187,
       "evidence": {
         "scanned_seconds": 31.3173125,
         "scan_offset": 50.13081250000003,
@@ -1810,11 +1810,11 @@
     "clip_01M4DCQ5AA7KJN7KPQ8DCS4BN7": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090605.0401056,
+      "updated_at": 1796178478.2369447,
       "evidence": {
-        "scanned_seconds": 33.3653125,
+        "scanned_seconds": 29.184,
         "scan_offset": 9.210625,
-        "scanned_through_seconds": 42.5759375,
+        "scanned_through_seconds": 38.394625000000005,
         "next_scan_offset": 9.210625,
         "source_fully_scanned": false,
         "local_model_revisions": {
@@ -3065,6 +3065,17 @@
           "last_action_tail_seconds": 2,
           "longest_gap_seconds": 2,
           "scoring_crop": "central"
+        },
+        {
+          "start": 17.210625,
+          "seconds": 19.0,
+          "active_ratio": 0.631578947368421,
+          "gameplay_ratio": 0.7894736842105263,
+          "gunfire_ratio": 0.8947368421052632,
+          "first_action_hint_seconds": 2,
+          "last_action_tail_seconds": 2,
+          "longest_gap_seconds": 2,
+          "scoring_crop": "central"
         }
       ],
       "candidate": {
@@ -3148,7 +3159,7 @@
     "clip_01M3ZA4KES2J0ED0K7HE3FCYGQ": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090629.4661736,
+      "updated_at": 1796178502.5975094,
       "evidence": {
         "scanned_seconds": 34.0053125,
         "scan_offset": 70.994625,
@@ -3193,7 +3204,7 @@
     "clip_01M4CFZSNYWMWQE7XDZSD438AV": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090650.016498,
+      "updated_at": 1796178524.777259,
       "evidence": {
         "scanned_seconds": 34.9226875,
         "scan_offset": 0.0,
@@ -3238,7 +3249,7 @@
     "clip_01M3TWTMJG51ZT990W5BZK0BTV": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090671.6613297,
+      "updated_at": 1796178548.3267846,
       "evidence": {
         "scanned_seconds": 35.0,
         "scan_offset": 101.49731250000025,
@@ -3283,11 +3294,11 @@
     "clip_01M47CH6RN29N9CDVZWX3XEEG1": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090694.1252675,
+      "updated_at": 1796178570.8220088,
       "evidence": {
-        "scanned_seconds": 30.016,
+        "scanned_seconds": 32.0213125,
         "scan_offset": 0.0,
-        "scanned_through_seconds": 30.016,
+        "scanned_through_seconds": 32.0213125,
         "next_scan_offset": 0.0,
         "source_fully_scanned": false,
         "local_model_revisions": {
@@ -3328,7 +3339,7 @@
     "clip_01M4D4WKB3PBCT08QWBHB9YXVM": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090715.6071074,
+      "updated_at": 1796178591.1395326,
       "evidence": {
         "scanned_seconds": 31.0186875,
         "scan_offset": 58.859125000000056,
@@ -3393,11 +3404,11 @@
     "clip_01M2NW1173MQ6GXX4FQ0XZKKTT": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090738.8540194,
+      "updated_at": 1796178614.3410354,
       "evidence": {
-        "scanned_seconds": 34.0053125,
+        "scanned_seconds": 32.0213125,
         "scan_offset": 137.01199999999997,
-        "scanned_through_seconds": 171.01731249999997,
+        "scanned_through_seconds": 169.03331249999997,
         "next_scan_offset": 137.01199999999997,
         "source_fully_scanned": false,
         "local_model_revisions": {
@@ -3438,7 +3449,7 @@
     "clip_01M2RM08F8EFCDDHWC0FD57742": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090763.7972083,
+      "updated_at": 1796178638.0566258,
       "evidence": {
         "scanned_seconds": 34.0266875,
         "scan_offset": 19.063312500000002,
@@ -3483,7 +3494,7 @@
     "clip_01M45R3R47HYN0AV4XKXHM11H0": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090782.4604647,
+      "updated_at": 1796178657.9871542,
       "evidence": {
         "scanned_seconds": 32.504,
         "scan_offset": 10.421000000000006,
@@ -3528,7 +3539,7 @@
     "clip_01M4C29746AKKCBC4KZV9HQJDK": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090807.7484221,
+      "updated_at": 1796178682.236285,
       "evidence": {
         "scanned_seconds": 34.2826875,
         "scan_offset": 106.99556249999995,
@@ -3573,7 +3584,7 @@
     "clip_01M499X33SNTVCNZ0Y24ESKH3D": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090830.7624955,
+      "updated_at": 1796178703.7497182,
       "evidence": {
         "scanned_seconds": 33.3670625,
         "scan_offset": 0.0,
@@ -3618,7 +3629,7 @@
     "clip_01M49ATM332YT5EBS5GQQSXVE0": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090851.374277,
+      "updated_at": 1796178724.1638153,
       "evidence": {
         "scanned_seconds": 35.0,
         "scan_offset": 140.8183125,
@@ -3663,7 +3674,7 @@
     "clip_01M4D5PDRSW2NEV9BZKY4HX1D0": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090878.0638864,
+      "updated_at": 1796178747.0728347,
       "evidence": {
         "scanned_seconds": 33.3226875,
         "scan_offset": 134.965375,
@@ -3728,7 +3739,7 @@
     "clip_01HSGVRBY0M7AD8RQYP6ZHY7ME": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090900.7259886,
+      "updated_at": 1796178770.0789967,
       "evidence": {
         "scanned_seconds": 33.3670625,
         "scan_offset": 17.5856875,
@@ -3773,7 +3784,7 @@
     "clip_01M324YE1B48TW2MCDDB6AT0C4": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090924.8704128,
+      "updated_at": 1796178794.3698168,
       "evidence": {
         "scanned_seconds": 34.0266875,
         "scan_offset": 31.0186875,
@@ -3818,7 +3829,7 @@
     "clip_01M3W2WHN85S6VF88HSHD18QHH": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1796090944.1559324,
+      "updated_at": 1796178813.1828318,
       "evidence": {
         "scanned_seconds": 35.0,
         "scan_offset": 14.212687500000001,
@@ -58119,6 +58130,314 @@
       "local_window_seconds": 25.0,
       "library_window_end": 47.0,
       "local_firefight_score": 78.436
+    },
+    "clip_01M8QF881QZ5SM95KYZQNAEEQ8": {
+      "platform": "kick",
+      "game": "Apex Legends",
+      "category_slug": "apex-legends",
+      "channel": "krimsonazure",
+      "clip_id": "clip_01M8QF881QZ5SM95KYZQNAEEQ8",
+      "clip_url": "https://kick.com/krimsonazure/clips/clip_01M8QF881QZ5SM95KYZQNAEEQ8",
+      "category_position": 4,
+      "prevalidated_title": "{ Outsmarting My Opponent }",
+      "prevalidated_duration_seconds": 82.0,
+      "prevalidated_media_url": "https://clips.kick.com/clips/fc/clip_01M8QF881QZ5SM95KYZQNAEEQ8/playlist.m3u8",
+      "prevalidated_views": 150,
+      "prevalidated_likes": 0,
+      "prevalidated_created_at": "2026-12-01T00:17:13.136675Z",
+      "library_screen_tag": "local-gameplay-gunfire-v2",
+      "library_visual_approved": false,
+      "library_local_pass": true,
+      "library_scanned_at": 1796170788.7106092,
+      "library_model_revisions": {
+        "vision": "d15189d7028b43f1d3e65039190477f6af591c2a",
+        "audio": "249a1fbf0286b40e7f1ed687a8ae396997bf7dc6"
+      },
+      "library_screen_method": "local CLIP gameplay contrast plus AudioSet gunfire tags",
+      "library_combat_evidence": {
+        "start": 22.0,
+        "seconds": 19.0,
+        "end": 41.0,
+        "score": 82.561,
+        "gameplay_ratio": 1.0,
+        "gunfire_bins": 3,
+        "audio_bins": 3,
+        "gunfire_ratio": 1.0,
+        "mean_gunfire_score": 0.1281,
+        "longest_inactive_seconds": 3.0,
+        "passed": true
+      },
+      "local_frame_count": 41,
+      "local_shooter_game": true,
+      "preview_seconds": 81.625,
+      "local_window_start": 22.0,
+      "local_window_seconds": 19.0,
+      "library_window_end": 41.0,
+      "local_firefight_score": 82.561
+    },
+    "clip_01M8B1ZH8VX6Q9X5GTNGJ7A45B": {
+      "platform": "kick",
+      "game": "Call of Duty: Warzone",
+      "category_slug": "call-of-duty-warzone",
+      "channel": "gamblingidiot",
+      "clip_id": "clip_01M8B1ZH8VX6Q9X5GTNGJ7A45B",
+      "clip_url": "https://kick.com/gamblingidiot/clips/clip_01M8B1ZH8VX6Q9X5GTNGJ7A45B",
+      "category_position": 9,
+      "prevalidated_title": "Warzone win",
+      "prevalidated_duration_seconds": 94.0,
+      "prevalidated_media_url": "https://clips.kick.com/clips/c2/clip_01M8B1ZH8VX6Q9X5GTNGJ7A45B/playlist.m3u8",
+      "prevalidated_views": 23,
+      "prevalidated_likes": 0,
+      "prevalidated_created_at": "2026-11-26T04:38:00.254162Z",
+      "library_screen_tag": "local-gameplay-gunfire-v2",
+      "library_visual_approved": false,
+      "library_local_pass": true,
+      "library_scanned_at": 1796171806.7177756,
+      "library_model_revisions": {
+        "vision": "d15189d7028b43f1d3e65039190477f6af591c2a",
+        "audio": "249a1fbf0286b40e7f1ed687a8ae396997bf7dc6"
+      },
+      "library_screen_method": "local CLIP gameplay contrast plus AudioSet gunfire tags",
+      "library_combat_evidence": {
+        "start": 48.0,
+        "seconds": 19.0,
+        "end": 67.0,
+        "score": 80.499,
+        "gameplay_ratio": 0.9,
+        "gunfire_bins": 3,
+        "audio_bins": 3,
+        "gunfire_ratio": 1.0,
+        "mean_gunfire_score": 0.225,
+        "longest_inactive_seconds": 2.0,
+        "passed": true
+      },
+      "local_frame_count": 48,
+      "local_shooter_game": true,
+      "preview_seconds": 95.875,
+      "local_window_start": 48.0,
+      "local_window_seconds": 19.0,
+      "library_window_end": 67.0,
+      "local_firefight_score": 80.499
+    },
+    "clip_01M6W61VBHMACFZB59HQTEXRX6": {
+      "platform": "kick",
+      "game": "Counter-Strike 2",
+      "category_slug": "counter-strike-2",
+      "channel": "wapzero",
+      "clip_id": "clip_01M6W61VBHMACFZB59HQTEXRX6",
+      "clip_url": "https://kick.com/wapzero/clips/clip_01M6W61VBHMACFZB59HQTEXRX6",
+      "category_position": 7,
+      "prevalidated_title": "how to win strat",
+      "prevalidated_duration_seconds": 40.0,
+      "prevalidated_media_url": "https://clips.kick.com/clips/5c/clip_01M6W61VBHMACFZB59HQTEXRX6/playlist.m3u8",
+      "prevalidated_views": 2,
+      "prevalidated_likes": 0,
+      "prevalidated_created_at": "2026-11-07T23:39:10.066518Z",
+      "library_screen_tag": "local-gameplay-gunfire-v2",
+      "library_visual_approved": false,
+      "library_local_pass": true,
+      "library_scanned_at": 1796172255.5583909,
+      "library_model_revisions": {
+        "vision": "d15189d7028b43f1d3e65039190477f6af591c2a",
+        "audio": "249a1fbf0286b40e7f1ed687a8ae396997bf7dc6"
+      },
+      "library_screen_method": "local CLIP gameplay contrast plus AudioSet gunfire tags",
+      "library_combat_evidence": {
+        "start": 8.358,
+        "seconds": 25.0,
+        "end": 33.358,
+        "score": 55.973,
+        "gameplay_ratio": 0.75,
+        "gunfire_bins": 3,
+        "audio_bins": 5,
+        "gunfire_ratio": 0.6,
+        "mean_gunfire_score": 0.0987,
+        "longest_inactive_seconds": 5.0,
+        "passed": true
+      },
+      "local_frame_count": 21,
+      "local_shooter_game": true,
+      "preview_seconds": 41.875,
+      "local_window_start": 8.358,
+      "local_window_seconds": 25.0,
+      "library_window_end": 33.358,
+      "local_firefight_score": 55.973
+    },
+    "clip_01M6W5QXKT513VQAD6H5QXYYWE": {
+      "platform": "kick",
+      "game": "Counter-Strike 2",
+      "category_slug": "counter-strike-2",
+      "channel": "wapzero",
+      "clip_id": "clip_01M6W5QXKT513VQAD6H5QXYYWE",
+      "clip_url": "https://kick.com/wapzero/clips/clip_01M6W5QXKT513VQAD6H5QXYYWE",
+      "category_position": 19,
+      "prevalidated_title": "ABAB striedav\u00fd r\u00fdm",
+      "prevalidated_duration_seconds": 68.0,
+      "prevalidated_media_url": "https://clips.kick.com/clips/ab/clip_01M6W5QXKT513VQAD6H5QXYYWE/playlist.m3u8",
+      "prevalidated_views": 6,
+      "prevalidated_likes": 0,
+      "prevalidated_created_at": "2026-11-07T23:33:37.723932Z",
+      "library_screen_tag": "local-gameplay-gunfire-v2",
+      "library_visual_approved": false,
+      "library_local_pass": true,
+      "library_scanned_at": 1796172285.186315,
+      "library_model_revisions": {
+        "vision": "d15189d7028b43f1d3e65039190477f6af591c2a",
+        "audio": "249a1fbf0286b40e7f1ed687a8ae396997bf7dc6"
+      },
+      "library_screen_method": "local CLIP gameplay contrast plus AudioSet gunfire tags",
+      "library_combat_evidence": {
+        "start": 28.0,
+        "seconds": 19.0,
+        "end": 47.0,
+        "score": 85.985,
+        "gameplay_ratio": 1.0,
+        "gunfire_bins": 3,
+        "audio_bins": 3,
+        "gunfire_ratio": 1.0,
+        "mean_gunfire_score": 0.2993,
+        "longest_inactive_seconds": 2.0,
+        "passed": true
+      },
+      "local_frame_count": 33,
+      "local_shooter_game": true,
+      "preview_seconds": 66.875,
+      "local_window_start": 28.0,
+      "local_window_seconds": 19.0,
+      "library_window_end": 47.0,
+      "local_firefight_score": 85.985
+    },
+    "clip_01M6WJYEXK3YT48AP9KCTBPBX6": {
+      "platform": "kick",
+      "game": "Fortnite",
+      "category_slug": "fortnite",
+      "channel": "therustyloco",
+      "clip_id": "clip_01M6WJYEXK3YT48AP9KCTBPBX6",
+      "clip_url": "https://kick.com/therustyloco/clips/clip_01M6WJYEXK3YT48AP9KCTBPBX6",
+      "category_position": 3,
+      "prevalidated_title": "waoow baby baby... lol",
+      "prevalidated_duration_seconds": 130.0,
+      "prevalidated_media_url": "https://clips.kick.com/clips/39/clip_01M6WJYEXK3YT48AP9KCTBPBX6/playlist.m3u8",
+      "prevalidated_views": 10,
+      "prevalidated_likes": 0,
+      "prevalidated_created_at": "2026-11-08T03:24:24.248144Z",
+      "library_screen_tag": "local-gameplay-gunfire-v2",
+      "library_visual_approved": false,
+      "library_local_pass": true,
+      "library_scanned_at": 1796172396.8038971,
+      "library_model_revisions": {
+        "vision": "d15189d7028b43f1d3e65039190477f6af591c2a",
+        "audio": "249a1fbf0286b40e7f1ed687a8ae396997bf7dc6"
+      },
+      "library_screen_method": "local CLIP gameplay contrast plus AudioSet gunfire tags",
+      "library_combat_evidence": {
+        "start": 22.0,
+        "seconds": 19.0,
+        "end": 41.0,
+        "score": 87.352,
+        "gameplay_ratio": 1.0,
+        "gunfire_bins": 3,
+        "audio_bins": 3,
+        "gunfire_ratio": 1.0,
+        "mean_gunfire_score": 0.3676,
+        "longest_inactive_seconds": 3.0,
+        "passed": true
+      },
+      "local_frame_count": 60,
+      "local_shooter_game": true,
+      "preview_seconds": 120,
+      "local_window_start": 22.0,
+      "local_window_seconds": 19.0,
+      "library_window_end": 41.0,
+      "local_firefight_score": 87.352
+    },
+    "clip_01M6WJGDTRB11NY2MV7JV6JHF6": {
+      "platform": "kick",
+      "game": "Fortnite",
+      "category_slug": "fortnite",
+      "channel": "bakedonarrival",
+      "clip_id": "clip_01M6WJGDTRB11NY2MV7JV6JHF6",
+      "clip_url": "https://kick.com/bakedonarrival/clips/clip_01M6WJGDTRB11NY2MV7JV6JHF6",
+      "category_position": 14,
+      "prevalidated_title": "pew pew",
+      "prevalidated_duration_seconds": 111.0,
+      "prevalidated_media_url": "https://clips.kick.com/clips/52/clip_01M6WJGDTRB11NY2MV7JV6JHF6/playlist.m3u8",
+      "prevalidated_views": 7,
+      "prevalidated_likes": 0,
+      "prevalidated_created_at": "2026-11-08T03:16:59.885074Z",
+      "library_screen_tag": "local-gameplay-gunfire-v2",
+      "library_visual_approved": false,
+      "library_local_pass": true,
+      "library_scanned_at": 1796172505.6429865,
+      "library_model_revisions": {
+        "vision": "d15189d7028b43f1d3e65039190477f6af591c2a",
+        "audio": "249a1fbf0286b40e7f1ed687a8ae396997bf7dc6"
+      },
+      "library_screen_method": "local CLIP gameplay contrast plus AudioSet gunfire tags",
+      "library_combat_evidence": {
+        "start": 6.0,
+        "seconds": 25.0,
+        "end": 31.0,
+        "score": 67.398,
+        "gameplay_ratio": 0.846,
+        "gunfire_bins": 3,
+        "audio_bins": 4,
+        "gunfire_ratio": 0.75,
+        "mean_gunfire_score": 0.1776,
+        "longest_inactive_seconds": 5.0,
+        "passed": true
+      },
+      "local_frame_count": 56,
+      "local_shooter_game": true,
+      "preview_seconds": 112.5,
+      "local_window_start": 6.0,
+      "local_window_seconds": 25.0,
+      "library_window_end": 31.0,
+      "local_firefight_score": 67.398
+    },
+    "clip_01JW5N2N7EVY6SZB17G8PQ9FG4": {
+      "platform": "kick",
+      "game": "Apex Legends",
+      "category_slug": "apex-legends",
+      "channel": "gowkaiser",
+      "clip_id": "clip_01JW5N2N7EVY6SZB17G8PQ9FG4",
+      "clip_url": "https://kick.com/gowkaiser/clips/clip_01JW5N2N7EVY6SZB17G8PQ9FG4",
+      "category_position": 16,
+      "prevalidated_title": "Empezando bien",
+      "prevalidated_duration_seconds": 57.0,
+      "prevalidated_media_url": "https://clips.kick.com/clips/33/clip_01JW5N2N7EVY6SZB17G8PQ9FG4/playlist.m3u8",
+      "prevalidated_views": 1107,
+      "prevalidated_likes": 0,
+      "prevalidated_created_at": "2025-05-26T06:40:53.707286Z",
+      "library_screen_tag": "local-gameplay-gunfire-v2",
+      "library_visual_approved": false,
+      "library_local_pass": true,
+      "library_scanned_at": 1796172580.897239,
+      "library_model_revisions": {
+        "vision": "d15189d7028b43f1d3e65039190477f6af591c2a",
+        "audio": "249a1fbf0286b40e7f1ed687a8ae396997bf7dc6"
+      },
+      "library_screen_method": "local CLIP gameplay contrast plus AudioSet gunfire tags",
+      "library_combat_evidence": {
+        "start": 24.0,
+        "seconds": 19.0,
+        "end": 43.0,
+        "score": 77.404,
+        "gameplay_ratio": 0.8,
+        "gunfire_bins": 3,
+        "audio_bins": 3,
+        "gunfire_ratio": 1.0,
+        "mean_gunfire_score": 0.2702,
+        "longest_inactive_seconds": 3.0,
+        "passed": true
+      },
+      "local_frame_count": 30,
+      "local_shooter_game": true,
+      "preview_seconds": 59.875,
+      "local_window_start": 24.0,
+      "local_window_seconds": 19.0,
+      "library_window_end": 43.0,
+      "local_firefight_score": 77.404
     }
   },
   "lanes": {},
