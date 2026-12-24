@@ -573,8 +573,8 @@
       "reviewed": {
         "1b29d717cd6da36f919baba1": {
           "status": "error",
-          "retry_after": 1798142369.4470139,
-          "updated_at": 1798120769.4470148
+          "retry_after": 1798174796.1232347,
+          "updated_at": 1798153196.1232362
         }
       }
     },
@@ -1365,7 +1365,7 @@
     "clip_01M4D6GC1SAQ1AEC0BH8741017": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120265.464436,
+      "updated_at": 1798152751.458333,
       "evidence": {
         "scanned_seconds": 29.2053125,
         "scan_offset": 70.8,
@@ -1430,7 +1430,7 @@
     "clip_01M2NX1GAFQBRYQY4HP4AX0EG9": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120287.8082592,
+      "updated_at": 1798152771.5617197,
       "evidence": {
         "scanned_seconds": 33.6213125,
         "scan_offset": 4.512062500000006,
@@ -1475,7 +1475,7 @@
     "clip_01M4DD0RFZD4ZF8QF93KRHEX3H": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120308.3697739,
+      "updated_at": 1798152788.5593812,
       "evidence": {
         "scanned_seconds": 35.0,
         "scan_offset": 15.011937499999995,
@@ -1520,7 +1520,7 @@
     "clip_01M4A7J2PPC76YHPG5XVD8NPXJ": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120327.6565695,
+      "updated_at": 1798152805.1146374,
       "evidence": {
         "scanned_seconds": 35.0,
         "scan_offset": 23.021,
@@ -1565,7 +1565,7 @@
     "clip_01M4CC0YWHTSY55G7SK7S4WS36": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120346.2267916,
+      "updated_at": 1798152821.213697,
       "evidence": {
         "scanned_seconds": 33.003125,
         "scan_offset": 5.0177499999999995,
@@ -1610,7 +1610,7 @@
     "clip_01M4BCSK75BP1CC204ENP65NA9": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120368.0732946,
+      "updated_at": 1798152840.1712422,
       "evidence": {
         "scanned_seconds": 34.5813125,
         "scan_offset": 46.722624999999994,
@@ -1655,7 +1655,7 @@
     "clip_01M4CS22TD2A02H7A87QBCRQTC": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120389.120876,
+      "updated_at": 1798152858.7986903,
       "evidence": {
         "scanned_seconds": 32.9026875,
         "scan_offset": 5.789937500000001,
@@ -1700,7 +1700,7 @@
     "clip_01M4D58C74JAHAG8Y2M7H31TGG": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120410.5589845,
+      "updated_at": 1798152877.7369175,
       "evidence": {
         "scanned_seconds": 33.344,
         "scan_offset": 58.51199999999999,
@@ -1765,7 +1765,7 @@
     "clip_01M25W70PRN46ZTKD2FRN1N7VP": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120430.8845375,
+      "updated_at": 1798152895.443529,
       "evidence": {
         "scanned_seconds": 31.3173125,
         "scan_offset": 50.13081250000003,
@@ -1810,7 +1810,7 @@
     "clip_01M4DCQ5AA7KJN7KPQ8DCS4BN7": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120450.5500848,
+      "updated_at": 1798152912.254813,
       "evidence": {
         "scanned_seconds": 29.184,
         "scan_offset": 9.210625,
@@ -3324,7 +3324,7 @@
     "clip_01M3ZA4KES2J0ED0K7HE3FCYGQ": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120473.196953,
+      "updated_at": 1798152933.006561,
       "evidence": {
         "scanned_seconds": 34.0053125,
         "scan_offset": 70.994625,
@@ -3369,7 +3369,7 @@
     "clip_01M4CFZSNYWMWQE7XDZSD438AV": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120493.663143,
+      "updated_at": 1798152952.4566822,
       "evidence": {
         "scanned_seconds": 34.9226875,
         "scan_offset": 0.0,
@@ -3414,7 +3414,7 @@
     "clip_01M3TWTMJG51ZT990W5BZK0BTV": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120515.153897,
+      "updated_at": 1798152971.7929118,
       "evidence": {
         "scanned_seconds": 35.0,
         "scan_offset": 101.49731250000025,
@@ -3459,7 +3459,7 @@
     "clip_01M47CH6RN29N9CDVZWX3XEEG1": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120534.3539114,
+      "updated_at": 1798152989.4425051,
       "evidence": {
         "scanned_seconds": 30.016,
         "scan_offset": 0.0,
@@ -3504,7 +3504,7 @@
     "clip_01M4D4WKB3PBCT08QWBHB9YXVM": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120553.8626747,
+      "updated_at": 1798153006.8155785,
       "evidence": {
         "scanned_seconds": 31.0186875,
         "scan_offset": 58.859125000000056,
@@ -3569,7 +3569,7 @@
     "clip_01M2NW1173MQ6GXX4FQ0XZKKTT": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120575.6205628,
+      "updated_at": 1798153025.8282201,
       "evidence": {
         "scanned_seconds": 32.0213125,
         "scan_offset": 137.01199999999997,
@@ -3614,7 +3614,7 @@
     "clip_01M2RM08F8EFCDDHWC0FD57742": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120598.1789067,
+      "updated_at": 1798153046.0295525,
       "evidence": {
         "scanned_seconds": 34.0266875,
         "scan_offset": 19.063312500000002,
@@ -3659,7 +3659,7 @@
     "clip_01M45R3R47HYN0AV4XKXHM11H0": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120616.0519357,
+      "updated_at": 1798153061.205326,
       "evidence": {
         "scanned_seconds": 32.504,
         "scan_offset": 10.421000000000006,
@@ -3704,11 +3704,11 @@
     "clip_01M4C29746AKKCBC4KZV9HQJDK": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120639.2767365,
+      "updated_at": 1798153081.0436592,
       "evidence": {
-        "scanned_seconds": 34.2826875,
+        "scanned_seconds": 32.0213125,
         "scan_offset": 106.99556249999995,
-        "scanned_through_seconds": 141.27824999999996,
+        "scanned_through_seconds": 139.01687499999994,
         "next_scan_offset": 106.99556249999995,
         "source_fully_scanned": false,
         "local_model_revisions": {
@@ -3749,7 +3749,7 @@
     "clip_01M499X33SNTVCNZ0Y24ESKH3D": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120659.9954438,
+      "updated_at": 1798153099.4533708,
       "evidence": {
         "scanned_seconds": 33.3670625,
         "scan_offset": 0.0,
@@ -3794,11 +3794,11 @@
     "clip_01M49ATM332YT5EBS5GQQSXVE0": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120678.4315236,
+      "updated_at": 1798153117.2530408,
       "evidence": {
-        "scanned_seconds": 34.8506875,
+        "scanned_seconds": 35.0,
         "scan_offset": 140.8183125,
-        "scanned_through_seconds": 175.66899999999998,
+        "scanned_through_seconds": 175.8183125,
         "next_scan_offset": 140.8183125,
         "source_fully_scanned": false,
         "local_model_revisions": {
@@ -3839,7 +3839,7 @@
     "clip_01M4D5PDRSW2NEV9BZKY4HX1D0": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120699.845451,
+      "updated_at": 1798153136.3578272,
       "evidence": {
         "scanned_seconds": 33.3226875,
         "scan_offset": 134.965375,
@@ -3904,7 +3904,7 @@
     "clip_01HSGVRBY0M7AD8RQYP6ZHY7ME": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120722.7428093,
+      "updated_at": 1798153156.108814,
       "evidence": {
         "scanned_seconds": 33.3670625,
         "scan_offset": 17.5856875,
@@ -3949,7 +3949,7 @@
     "clip_01M324YE1B48TW2MCDDB6AT0C4": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120745.4574153,
+      "updated_at": 1798153176.0680783,
       "evidence": {
         "scanned_seconds": 34.0266875,
         "scan_offset": 31.0186875,
@@ -3994,11 +3994,11 @@
     "clip_01M3W2WHN85S6VF88HSHD18QHH": {
       "scan_policy": "action-first-temporal-v1",
       "status": "scanned",
-      "updated_at": 1798120763.317762,
+      "updated_at": 1798153189.6396236,
       "evidence": {
-        "scanned_seconds": 35.0,
+        "scanned_seconds": 30.9893125,
         "scan_offset": 14.212687500000001,
-        "scanned_through_seconds": 49.2126875,
+        "scanned_through_seconds": 45.202,
         "next_scan_offset": 14.212687500000001,
         "source_fully_scanned": false,
         "local_model_revisions": {
