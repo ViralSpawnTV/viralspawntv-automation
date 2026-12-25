@@ -94431,117 +94431,777 @@
       "status": "local_reject",
       "updated_at": 1798118754.2419283,
       "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93Z9VNZW1AZKYEA3ZPN3GKV": {
+      "status": "local_reject",
+      "updated_at": 1798202119.2674606,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93WWPWEMKY3P8F8C5Q80Y9Y": {
+      "status": "local_reject",
+      "updated_at": 1798202119.431628,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93WV02A48F8E3CMXTK83W4Z": {
+      "status": "local_reject",
+      "updated_at": 1798202119.5946918,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93WSGMN0G65264AR0C6PRXM": {
+      "status": "local_reject",
+      "updated_at": 1798202119.757513,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93VABBMKTF8B70VVH9946MB": {
+      "status": "local_reject",
+      "updated_at": 1798202139.8641737,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93SBKQ5SHJAQZPF6TYV85MV": {
+      "status": "local_reject",
+      "updated_at": 1798202140.0299416,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93S1Y6K4JR4DZGYHDETXX01": {
+      "status": "local_reject",
+      "updated_at": 1798202140.1894636,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93PHPYQZV7EMPRXA4C3BSVY": {
+      "status": "local_reject",
+      "updated_at": 1798202140.3488936,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93P2GFB826VQMPXEDRYFAK7": {
+      "status": "local_reject",
+      "updated_at": 1798202140.519944,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93MP7V0Y9HVNPTHXJGD09WR": {
+      "status": "local_reject",
+      "updated_at": 1798202140.6803765,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93M1CS526ESJ6WH4WPHT82G": {
+      "status": "local_reject",
+      "updated_at": 1798202140.8405747,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93M0RWJSQKPT0B420NX7W28": {
+      "status": "local_reject",
+      "updated_at": 1798202141.0000205,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93KQKWGGGK7VR8WBR2SZHHN": {
+      "status": "local_reject",
+      "updated_at": 1798202141.1610265,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93K914DJG9432T0J9PTVWK4": {
+      "status": "local_reject",
+      "updated_at": 1798202177.6734378,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93JGF1YSB2RCZHZ53EXTY70": {
+      "status": "local_reject",
+      "updated_at": 1798202177.8424249,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93HBG7493VF9H2JVQ9REEDM": {
+      "status": "local_reject",
+      "updated_at": 1798202178.0035784,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93H5TTMHW775CCMSAK59KTM": {
+      "status": "passed",
+      "updated_at": 1798202220.6721158,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GE1HC59CWS8234SEASCE54": {
+      "status": "local_reject",
+      "updated_at": 1798202228.9984558,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GE1H191E4VAQ899HC7FP0F": {
+      "status": "local_reject",
+      "updated_at": 1798202279.538912,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GDQCWPWENJFANJ6ZQK49B7": {
+      "status": "local_reject",
+      "updated_at": 1798202279.7002573,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GDPR0Y3BTTSWEF2YA1W6BZ": {
+      "status": "passed",
+      "updated_at": 1798202324.6845393,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GDPQ9Y40M7SC6R561AA1WH": {
+      "status": "local_reject",
+      "updated_at": 1798202324.848031,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GDPMQENSCBJ7YG30FPV06K": {
+      "status": "local_reject",
+      "updated_at": 1798202350.2954702,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GDPD7R1Q1MTX9GQA5F0J51": {
+      "status": "local_reject",
+      "updated_at": 1798202350.467139,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GDMGQ0H3Z5ZDR2SK5VTMHE": {
+      "status": "local_reject",
+      "updated_at": 1798202350.6353853,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GDJWQDHCZWZQY0XM8D7CSZ": {
+      "status": "local_reject",
+      "updated_at": 1798202398.8139331,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GDFQMGQF93GV94RBK89N82": {
+      "status": "local_reject",
+      "updated_at": 1798202398.9856699,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GDDQ4CNSHB1E319202MR4X": {
+      "status": "local_reject",
+      "updated_at": 1798202399.1465774,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GDBB8Y36226BKQKASEWEHP": {
+      "status": "local_reject",
+      "updated_at": 1798202416.8643105,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GD80QPCTRMP1VF16EQFH8Y": {
+      "status": "local_reject",
+      "updated_at": 1798202458.3025627,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GD3BGCRFHH9FGSHD93C66S": {
+      "status": "local_reject",
+      "updated_at": 1798202458.4633229,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GD37EAB7573TH350212CQY": {
+      "status": "local_reject",
+      "updated_at": 1798202483.8430302,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GCYR8VC041GV3VMQM2J2VB": {
+      "status": "local_reject",
+      "updated_at": 1798202484.01337,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DJ1E9YTCXWRXSQTA791H1D": {
+      "status": "local_reject",
+      "updated_at": 1798202492.4790595,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DHW23GPCHM5HKKX6A18DRE": {
+      "status": "local_reject",
+      "updated_at": 1798202492.6395981,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DHTRA3MNYS5BJ7XC7HKMST": {
+      "status": "local_reject",
+      "updated_at": 1798202492.8001099,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DHSMGTFD18V3QF4YEQXQW3": {
+      "status": "local_reject",
+      "updated_at": 1798202492.9596686,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DHQ5W3YW2W4DXMBQYX29DH": {
+      "status": "passed",
+      "updated_at": 1798202521.5314918,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DHP2WSN1W1VHDT194CQ8CK": {
+      "status": "passed",
+      "updated_at": 1798202560.0992198,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DHNQ64KJC6VXWXRY65Y7BG": {
+      "status": "local_reject",
+      "updated_at": 1798202560.2667534,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DHMETFNW7WTMHBB9HY4118": {
+      "status": "local_reject",
+      "updated_at": 1798202604.1656597,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DHEFRSCBGA2J00X2Z8DTA8": {
+      "status": "local_reject",
+      "updated_at": 1798202604.3319278,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DH9T6830301QQMS2CJET8D": {
+      "status": "local_reject",
+      "updated_at": 1798202624.9345813,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DH5VT2G8RBW9XX7M83TP6Z": {
+      "status": "local_reject",
+      "updated_at": 1798202657.6019537,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DH5RA030JBV34D7E0XZNWW": {
+      "status": "local_reject",
+      "updated_at": 1798202657.7623258,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FDBC928SRGW0BYAQR28C8G": {
+      "status": "local_reject",
+      "updated_at": 1798202666.12659,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FD4JPK4RAZ00BAP9ZGQ6X6": {
+      "status": "local_reject",
+      "updated_at": 1798202716.5297298,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FCT3HNWB0X69HN5K4WTCPY": {
+      "status": "local_reject",
+      "updated_at": 1798202767.1565223,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FCRHWJCJG38X4H6557QRCM": {
+      "status": "local_reject",
+      "updated_at": 1798202805.1902103,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FCP6KXSMEZ94E9XFP9V91F": {
+      "status": "passed",
+      "updated_at": 1798202844.9414666,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FCN2RTQRT63KYVPCA9FHRM": {
+      "status": "local_reject",
+      "updated_at": 1798202860.4410005,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FCKQ5E4WGRMVV7TX40B4RH": {
+      "status": "local_reject",
+      "updated_at": 1798202860.6094217,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FCJHYSNMMQE13HWKS770YZ": {
+      "status": "passed",
+      "updated_at": 1798202894.6037633,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FCHX9VSV4DETRNP2PGK5C5": {
+      "status": "local_reject",
+      "updated_at": 1798202924.7359567,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FCHRF8AAZGGMTKGT3H1C8P": {
+      "status": "local_reject",
+      "updated_at": 1798202924.9029164,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FCDB6N2XY7102MQ6CP4CJ1": {
+      "status": "passed",
+      "updated_at": 1798202976.9845545,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FBYDTETGMRTFT3VP1T1C5R": {
+      "status": "passed",
+      "updated_at": 1798203018.659512,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FBXMNA40RNQY054NGYBQAE": {
+      "status": "local_reject",
+      "updated_at": 1798203068.264593,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FBVMDKR517ED1B5BZSA61P": {
+      "status": "local_reject",
+      "updated_at": 1798203121.5079763,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FBFD60R9AHYNDAQJVF50JE": {
+      "status": "local_reject",
+      "updated_at": 1798203121.6743045,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FBBCRXD5YEMV5GYBJQMFT6": {
+      "status": "local_reject",
+      "updated_at": 1798203137.1765757,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FB3B61WYAQVV0SVNXAWPZK": {
+      "status": "local_reject",
+      "updated_at": 1798203137.3427038,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9FA9YP6C46V88AAEN1QZV93": {
+      "status": "local_reject",
+      "updated_at": 1798203137.5034459,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9F9X5CD5WWC47KXCSQPA2VP": {
+      "status": "local_reject",
+      "updated_at": 1798203137.664672,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9F9VZBS0JXG2MKSKCP4B1VJ": {
+      "status": "local_reject",
+      "updated_at": 1798203167.5969431,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9W2KN714456FJ2SX0QM793W": {
+      "status": "local_reject",
+      "updated_at": 1798203178.3629417,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9W2JXB3ZD5H40182JNGX3G8": {
+      "status": "local_reject",
+      "updated_at": 1798203178.5245824,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9W2JJWNQFJGREPTVG7E1A4W": {
+      "status": "local_reject",
+      "updated_at": 1798203178.6849802,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9VVM3PXGGAWC93Y8V0F2GK3": {
+      "status": "passed",
+      "updated_at": 1798203230.3682623,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93GYSZEF67MPM7WZB0B9SJM": {
+      "status": "passed",
+      "updated_at": 1798203312.4398162,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93GRQ4WVAYY9RH2YGA8N611": {
+      "status": "local_reject",
+      "updated_at": 1798203312.6033287,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93FEP9B583S8SVM0NWPNH76": {
+      "status": "local_reject",
+      "updated_at": 1798203352.2134988,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93C5NHSX645BDJWXXS78ZS9": {
+      "status": "local_reject",
+      "updated_at": 1798203352.380934,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M93BYEQN7V1MXCYQ7VHMXMCT": {
+      "status": "local_reject",
+      "updated_at": 1798203352.5431936,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01JX3SDSV95ZBQ3B03A549PM7B": {
+      "status": "local_reject",
+      "updated_at": 1798203356.4604528,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GCTPWJHB30645JKP8526ZK": {
+      "status": "passed",
+      "updated_at": 1798203386.8817174,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GCRSTSAHRHYEYGWR4HAC6Y": {
+      "status": "local_reject",
+      "updated_at": 1798203387.0443614,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GCRFF9S59QDQHED62V67X7": {
+      "status": "passed",
+      "updated_at": 1798203436.5190046,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GCPV7HDXR7E6BXG6KMDE66": {
+      "status": "local_reject",
+      "updated_at": 1798203436.6918225,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GCPR89305PFV1CY7H03FSW": {
+      "status": "local_reject",
+      "updated_at": 1798203457.3404953,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GCJA08HPDFHCBFR05CVQEX": {
+      "status": "local_reject",
+      "updated_at": 1798203484.1028275,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GCJ9WTQTMNQQR2F842EKSJ": {
+      "status": "local_reject",
+      "updated_at": 1798203484.2662146,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GCEK69DYH37YKM3MV7X3PS": {
+      "status": "local_reject",
+      "updated_at": 1798203484.4279418,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GCCR209HCHAZZQP48M07N9": {
+      "status": "local_reject",
+      "updated_at": 1798203484.5891843,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GCAZQGFBEGYF8XQA59HYX3": {
+      "status": "local_reject",
+      "updated_at": 1798203484.7513132,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GC8CPN2A0KNM8NH5K1FGXZ": {
+      "status": "local_reject",
+      "updated_at": 1798203484.9177942,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GC7X6RRGCGFKPRZR21HNPK": {
+      "status": "local_reject",
+      "updated_at": 1798203485.092751,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GC7TRRZJHZP6K7CDTV0Q7B": {
+      "status": "local_reject",
+      "updated_at": 1798203485.2545054,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GC71TFWFPGNA5J9TR95N30": {
+      "status": "local_reject",
+      "updated_at": 1798203485.4158597,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9GC430K8827RMTR765QRBCT": {
+      "status": "local_reject",
+      "updated_at": 1798203485.5776489,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DGZS486NB0WAGWXBGAA3TG": {
+      "status": "local_reject",
+      "updated_at": 1798203494.0200763,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DGXXG169523WE7KXTD6T2Y": {
+      "status": "passed",
+      "updated_at": 1798203516.4690251,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DGXGW79QF3NYWXJF0DQN6C": {
+      "status": "local_reject",
+      "updated_at": 1798203542.907664,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DGVCH33D8YESH2Y6CJV96E": {
+      "status": "local_reject",
+      "updated_at": 1798203543.0698018,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DGV59JDQM2JZTS3NRVQQG9": {
+      "status": "passed",
+      "updated_at": 1798203565.56417,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DGS0J3DS3SKMQB5AJMB9P2": {
+      "status": "local_reject",
+      "updated_at": 1798203590.2554638,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DGNTMPVYQJXXQS7X5WTX4B": {
+      "status": "local_reject",
+      "updated_at": 1798203610.8142073,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DGM6F198JJ3G2BJHQ1X6H0": {
+      "status": "local_reject",
+      "updated_at": 1798203610.9809754,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DGF17P83CJXHGCYNH3KVEN": {
+      "status": "local_reject",
+      "updated_at": 1798203611.1485362,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DGC7NCT2SYR635QXTEDSKC": {
+      "status": "local_reject",
+      "updated_at": 1798203636.489344,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DGB68G6QZ4YS9VG5MP2K52": {
+      "status": "passed",
+      "updated_at": 1798203658.5177753,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DG8VFASVAHR4YH3TARN0VJ": {
+      "status": "local_reject",
+      "updated_at": 1798203658.6845474,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DG4H16JDHHJ7P8ZZBMBH3A": {
+      "status": "local_reject",
+      "updated_at": 1798203658.8470032,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9DG26EZSQ2B2KTCNZK1FA72": {
+      "status": "passed",
+      "updated_at": 1798203674.2555676,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9F9RPXED9AKXNEKERE4AHYS": {
+      "status": "local_reject",
+      "updated_at": 1798203682.3483126,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9F9P65AE75BWD88ES026V16": {
+      "status": "local_reject",
+      "updated_at": 1798203719.616697,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9F9H9V4RNEKE2M46D60AM8D": {
+      "status": "local_reject",
+      "updated_at": 1798203764.3418028,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9F9EE4REE8CRG5Q680ED8SA": {
+      "status": "local_reject",
+      "updated_at": 1798203791.346476,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9F9D6AZPCMW166XRN2PWD58": {
+      "status": "local_reject",
+      "updated_at": 1798203791.508249,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9F9AHKEVJDDMK5M47NT9NTX": {
+      "status": "local_reject",
+      "updated_at": 1798203791.66878,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9F98GMHAF6R8SPTJ6C4GCBH": {
+      "status": "local_reject",
+      "updated_at": 1798203791.829696,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9F97FCJ0CZBT9WT1GF2C4EH": {
+      "status": "local_reject",
+      "updated_at": 1798203791.997963,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9F810JS151D1T5WCMMH1AES": {
+      "status": "local_reject",
+      "updated_at": 1798203792.1606157,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9F7F85CJ3J7KWXXZYHSJ9HD": {
+      "status": "local_reject",
+      "updated_at": 1798203792.3236551,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9F7CA0QZS89Y4Q26328N0EA": {
+      "status": "local_reject",
+      "updated_at": 1798203792.4843354,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9F75D7VPJ7FXNKNPR6VXNVB": {
+      "status": "local_reject",
+      "updated_at": 1798203811.0620437,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9F6QG5DBSKCYDEQQ77CW21X": {
+      "status": "local_reject",
+      "updated_at": 1798203834.8733232,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9F6PN63C5PD9WB63QR89ECQ": {
+      "status": "local_reject",
+      "updated_at": 1798203835.049568,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9F6KM95E1QBN3FAAB1XZ23D": {
+      "status": "local_reject",
+      "updated_at": 1798203871.7049768,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9VSNN13N69EDGWXPSQCVP2B": {
+      "status": "passed",
+      "updated_at": 1798203932.8787913,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9VQQ15AHHQ4PAWEG2Y3SV88": {
+      "status": "passed",
+      "updated_at": 1798203985.8553014,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9VNRQ53MDEX8VW5K14H87N0": {
+      "status": "local_reject",
+      "updated_at": 1798203986.0248325,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9VA3S48H3TN4RY76DWRRBQE": {
+      "status": "passed",
+      "updated_at": 1798204038.210744,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9V9MM4498PZ788N4TQQZFM9": {
+      "status": "local_reject",
+      "updated_at": 1798204038.377167,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9V9GPDP18VCBEPY4HTE0717": {
+      "status": "local_reject",
+      "updated_at": 1798204038.5393617,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9V8HPH3QVVEYCSTM49N7NXA": {
+      "status": "local_reject",
+      "updated_at": 1798204038.7017195,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9V6JPMRTT3YRNJDKSNR6EYZ": {
+      "status": "local_reject",
+      "updated_at": 1798204083.2297943,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9V5HVKENYNA7SKW7JB4RF9B": {
+      "status": "local_reject",
+      "updated_at": 1798204083.4001584,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M9V5B29HMA2XZTDPEM8193CG": {
+      "status": "local_reject",
+      "updated_at": 1798204083.5616314,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M8BD2A7JJ490KZWWSPWP57JM": {
+      "status": "local_reject",
+      "updated_at": 1798204109.4813812,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M8A61BQQGRBY44J07RRB7Q6D": {
+      "status": "local_reject",
+      "updated_at": 1798204158.948725,
+      "policy": "local-gameplay-gunfire-v2"
+    },
+    "clip_01M8CCCNKRWY6QBJAWE3AQGP7Q": {
+      "status": "local_reject",
+      "updated_at": 1798204203.1696892,
+      "policy": "local-gameplay-gunfire-v2"
     }
   },
   "pending": {},
   "lanes": {
     "call-of-duty-warzone:date:day": {
-      "cursor": "clip_01MAK3R1K8GFG5HPMPT33FAP6B"
+      "done_at": 1798203262.3657858
     },
     "call-of-duty-warzone:date:week": {
-      "cursor": "clip_01MA9DW1F0KJYMT3X8789RTGF0"
+      "cursor": "clip_01MA8MZP6HT0EM6HW5ZPY2ZDDW"
     },
     "call-of-duty-warzone:date:month": {
-      "cursor": "clip_01M93ZVHMS8AY8J9FQHG9D5061"
+      "cursor": "clip_01M92N0CBDM1WYX8DE3AQH0H4A"
     },
     "call-of-duty-warzone:view:week": {
-      "cursor": "clip_01MA0SHKY817AFHC5RHB3D2YDY"
+      "done_at": 1798202220.9723341
     },
     "call-of-duty-warzone:view:month": {
-      "cursor": "clip_01M86NG6V48R173VEA0KCG7Z7W"
+      "done_at": 1798202222.297836
     },
     "call-of-duty-warzone:view:all": {
-      "done_at": 1798117924.152233
+      "cursor": "clip_01JX3SDSV95ZBQ3B03A549PM7B"
     },
     "valorant:date:day": {
-      "done_at": 1798116700.5953248
+      "cursor": "clip_01MAPEK8H3PNFQTNBCY71NS8T6"
     },
     "valorant:date:week": {
-      "cursor": "clip_01MABK507HYTW5JYDRMPZEG5HB"
+      "cursor": "clip_01MABAZ7FFPNXX4D439ZN0PQKA"
     },
     "valorant:date:month": {
-      "cursor": "clip_01M9GE2TTFK24731ZT61N2364E"
+      "cursor": "clip_01M9GBZXRYXHA5DJGJSESD9QPA"
     },
     "valorant:view:week": {
-      "done_at": 1798116854.1710863
+      "cursor": "clip_01MA5CCWR6TSK50WVKF7MRSW8B"
     },
     "valorant:view:month": {
-      "cursor": "clip_01M940RKW9G976QJKV9RJ45X1V"
+      "cursor": "clip_01M8PTEMRA3P7PZYY2THK4RPBP"
     },
     "valorant:view:all": {
-      "cursor": "clip_01H6SAFFF2C3CVS6MY4TP61FX6"
+      "cursor": "clip_01H0X1WQS8YRRG39PVJSVKMJAD"
     },
     "counter-strike-2:date:day": {
-      "done_at": 1798116858.3343887
+      "cursor": "clip_01MAPDSYWYQXJQY2HWBAVQ1PR1"
     },
     "counter-strike-2:date:week": {
-      "cursor": "clip_01MABP74K4TJP9ASMV5HERR2DX"
+      "cursor": "clip_01MABJ8QGZ4CA5P6WSYX1F1A09"
     },
     "counter-strike-2:date:month": {
-      "cursor": "clip_01M9DJ3MAY1V6WE65C1WRP1AYE"
+      "cursor": "clip_01M9DG26EZSQ2B2KTCNZK1FA72"
     },
     "counter-strike-2:view:week": {
-      "cursor": "clip_01MA28C23N0G0JS4ZN795EC9EA"
+      "done_at": 1798202658.0688531
     },
     "counter-strike-2:view:month": {
-      "cursor": "clip_01M9SBSWE9DG0GFA7BBT73SXQV"
+      "cursor": "clip_01M9S4D1TBX2KWJZ7BHW6HW5RN"
     },
     "counter-strike-2:view:all": {
-      "cursor": "clip_01H4C7DYQGE6GQX6R9EY0ZTR6W"
+      "done_at": 1798203677.1045995
     },
     "fortnite:date:day": {
-      "done_at": 1798117039.9779015
+      "cursor": "clip_01MAP26286AFSY1GCZH0ZH7NGB"
     },
     "fortnite:date:week": {
-      "cursor": "clip_01MA8MTEPAS9XM60AV3V1ZBJCS"
+      "cursor": "clip_01MA8JXPSMRRPCRHBEXDZD62YW"
     },
     "fortnite:date:month": {
-      "cursor": "clip_01M9FDJEKWCZ15DZ13NKSPPX8D"
+      "cursor": "clip_01M9F6HJY2AAB7633F7HES1FCV"
     },
     "fortnite:view:week": {
-      "cursor": "clip_01MA3RC140Q6YE5TGH98ZF2G2Q"
+      "cursor": "clip_01MA3D1GR16D5CX3P4JWSVRSBS"
     },
     "fortnite:view:month": {
-      "cursor": "clip_01M85KXYEKVX62P72TAPN4SQJF"
+      "done_at": 1798203171.7366984
     },
     "fortnite:view:all": {
-      "cursor": "clip_01GX4EFERREN9RAQGF6X4P4GGM"
+      "done_at": 1798203874.502468
     },
     "apex-legends:date:day": {
-      "cursor": "clip_01MAJF0ZEQS00E12P03JXFQ159"
+      "done_at": 1798203174.4032419
     },
     "apex-legends:date:week": {
-      "done_at": 1798117343.0947106
+      "cursor": "clip_01MAN19AMB22JGBDCBZPNPJJVF"
     },
     "apex-legends:date:month": {
-      "cursor": "clip_01M9WYARYMVN7PPQXAX2XZE009"
+      "cursor": "clip_01M9V5B29HMA2XZTDPEM8193CG"
     },
     "apex-legends:view:week": {
-      "cursor": "clip_01MA9XG6F928QG0P7P89M11PQ9"
+      "done_at": 1798204083.8677197
     },
     "apex-legends:view:month": {
-      "done_at": 1798117347.0664682
+      "cursor": "clip_01M8F23SG3FGAJAWTGM2QBEVES"
     },
     "apex-legends:view:all": {
-      "cursor": "clip_01H7H9S6X1YP4DG3P14VXM7KJZ"
+      "cursor": "clip_01H6TN5322VV77QXEKAB7VS957"
     },
     "marvel-rivals:date:day": {
-      "cursor": "clip_01MAH8TPC9HB6T2MW6C3GNAWW3"
+      "done_at": 1798203234.8244858
     },
     "marvel-rivals:date:week": {
-      "cursor": "clip_01MA5EXJ19YN1VSSS3ECVMG1E4"
+      "done_at": 1798204206.3566115
     },
     "marvel-rivals:date:month": {
-      "cursor": "clip_01MA5EXJ19YN1VSSS3ECVMG1E4"
+      "cursor": "clip_01MA1XVF3FARFAR7ZCS9CNZ5CE"
     },
     "marvel-rivals:view:week": {
-      "cursor": "clip_01MA3Q60N1AT1NBJP27Q8N0QN0"
+      "done_at": 1798203238.780379
     },
     "marvel-rivals:view:month": {
-      "cursor": "clip_01M88G652G3GWHRVCWKKMB2C8A"
+      "done_at": 1798203240.0902684
     },
     "marvel-rivals:view:all": {
-      "cursor": "clip_01HXKANWCTW02P9FRK8414KWYJ"
+      "done_at": 1798203241.491954
     },
     "overwatch-2:date:day": {},
     "overwatch-2:date:week": {},
@@ -94550,48 +95210,28 @@
     "overwatch-2:view:month": {},
     "overwatch-2:view:all": {},
     "call-of-duty-black-ops-7:date:day": {
-      "done_at": 1798116351.6483946
+      "done_at": 1798202054.060118
     },
     "call-of-duty-black-ops-7:date:week": {
-      "done_at": 1798116353.1666276
+      "cursor": "clip_01MA5X329ACKRQ6D93DNMS2FVN"
     },
     "call-of-duty-black-ops-7:date:month": {
-      "cursor": "clip_01MA3085HGJXN01SSGP3MS7EDB"
+      "cursor": "clip_01M9X4DDSCQ7117RPGPK6Y1FJ1"
     },
     "call-of-duty-black-ops-7:view:week": {
-      "done_at": 1798117373.3987346
+      "done_at": 1798203258.3358018
     },
     "call-of-duty-black-ops-7:view:month": {
-      "done_at": 1798116357.0787125
+      "done_at": 1798203259.6630762
     },
     "call-of-duty-black-ops-7:view:all": {
-      "cursor": "clip_01K6KKFPBK2FPVKZ0M272B9TZM"
+      "cursor": "clip_01K6K1ENAHAFTH8NX5Y70RN8C6"
     }
   },
   "lane_position": 42,
   "recent_evidence": [
     {
-      "clip_id": "clip_01M9GE5F8RK02VYV51MFFEADNK",
-      "game": "Valorant",
-      "passed": false,
-      "evidence": {
-        "start": 72.0,
-        "seconds": 19.0,
-        "end": 91.0,
-        "score": 0.048,
-        "gameplay_ratio": 0.0,
-        "gunfire_bins": 0,
-        "audio_bins": 3,
-        "gunfire_ratio": 0.0,
-        "mean_gunfire_score": 0.0024,
-        "longest_inactive_seconds": 19.0,
-        "passed": false
-      },
-      "window_start": 72.0,
-      "window_seconds": 19.0
-    },
-    {
-      "clip_id": "clip_01M9GE2TTFK24731ZT61N2364E",
+      "clip_id": "clip_01M9GCEK69DYH37YKM3MV7X3PS",
       "game": "Valorant",
       "passed": false,
       "evidence": null,
@@ -94599,263 +95239,103 @@
       "window_seconds": null
     },
     {
-      "clip_id": "clip_01M9DKRC6VQH0322K28NKTVDJB",
-      "game": "Counter-Strike 2",
+      "clip_id": "clip_01M9GCCR209HCHAZZQP48M07N9",
+      "game": "Valorant",
       "passed": false,
-      "evidence": {
-        "start": 30.0,
-        "seconds": 19.0,
-        "end": 49.0,
-        "score": 50.64,
-        "gameplay_ratio": 0.9,
-        "gunfire_bins": 1,
-        "audio_bins": 3,
-        "gunfire_ratio": 0.333,
-        "mean_gunfire_score": 0.0654,
-        "longest_inactive_seconds": 9.0,
-        "passed": false
-      },
-      "window_start": 30.0,
-      "window_seconds": 19.0
+      "evidence": null,
+      "window_start": null,
+      "window_seconds": null
     },
     {
-      "clip_id": "clip_01M9DKN4PANSF8FFKXN5D9W9MK",
+      "clip_id": "clip_01M9GCAZQGFBEGYF8XQA59HYX3",
+      "game": "Valorant",
+      "passed": false,
+      "evidence": null,
+      "window_start": null,
+      "window_seconds": null
+    },
+    {
+      "clip_id": "clip_01M9GC8CPN2A0KNM8NH5K1FGXZ",
+      "game": "Valorant",
+      "passed": false,
+      "evidence": null,
+      "window_start": null,
+      "window_seconds": null
+    },
+    {
+      "clip_id": "clip_01M9GC7X6RRGCGFKPRZR21HNPK",
+      "game": "Valorant",
+      "passed": false,
+      "evidence": null,
+      "window_start": null,
+      "window_seconds": null
+    },
+    {
+      "clip_id": "clip_01M9GC7TRRZJHZP6K7CDTV0Q7B",
+      "game": "Valorant",
+      "passed": false,
+      "evidence": null,
+      "window_start": null,
+      "window_seconds": null
+    },
+    {
+      "clip_id": "clip_01M9GC71TFWFPGNA5J9TR95N30",
+      "game": "Valorant",
+      "passed": false,
+      "evidence": null,
+      "window_start": null,
+      "window_seconds": null
+    },
+    {
+      "clip_id": "clip_01M9GC430K8827RMTR765QRBCT",
+      "game": "Valorant",
+      "passed": false,
+      "evidence": null,
+      "window_start": null,
+      "window_seconds": null
+    },
+    {
+      "clip_id": "clip_01M9DGZS486NB0WAGWXBGAA3TG",
+      "game": "Counter-Strike 2",
+      "passed": false,
+      "evidence": null,
+      "window_start": null,
+      "window_seconds": null
+    },
+    {
+      "clip_id": "clip_01M9DGXXG169523WE7KXTD6T2Y",
       "game": "Counter-Strike 2",
       "passed": true,
       "evidence": {
-        "start": 72.0,
+        "start": 0.0,
         "seconds": 19.0,
-        "end": 91.0,
-        "score": 80.054,
-        "gameplay_ratio": 0.9,
+        "end": 19.0,
+        "score": 74.479,
+        "gameplay_ratio": 0.8,
         "gunfire_bins": 3,
         "audio_bins": 3,
         "gunfire_ratio": 1.0,
-        "mean_gunfire_score": 0.2027,
-        "longest_inactive_seconds": 3.0,
+        "mean_gunfire_score": 0.1239,
+        "longest_inactive_seconds": 4.0,
         "passed": true
       },
-      "window_start": 72.0,
+      "window_start": 0.0,
       "window_seconds": 19.0
     },
     {
-      "clip_id": "clip_01M9DKFWWR025AHPRD9XWAJKDN",
+      "clip_id": "clip_01M9DGXGW79QF3NYWXJF0DQN6C",
       "game": "Counter-Strike 2",
-      "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
-    },
-    {
-      "clip_id": "clip_01M9DK37P0NKPQH0CXHCK5RXWA",
-      "game": "Counter-Strike 2",
-      "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
-    },
-    {
-      "clip_id": "clip_01M9DK024WDVZMRXWY6VH0DM52",
-      "game": "Counter-Strike 2",
-      "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
-    },
-    {
-      "clip_id": "clip_01M9DJX422QBN5AE0VTFN4BR3X",
-      "game": "Counter-Strike 2",
-      "passed": false,
-      "evidence": {
-        "start": 10.0,
-        "seconds": 19.0,
-        "end": 29.0,
-        "score": 4.004,
-        "gameplay_ratio": 0.1,
-        "gunfire_bins": 0,
-        "audio_bins": 3,
-        "gunfire_ratio": 0.0,
-        "mean_gunfire_score": 0.0002,
-        "longest_inactive_seconds": 19.0,
-        "passed": false
-      },
-      "window_start": 10.0,
-      "window_seconds": 19.0
-    },
-    {
-      "clip_id": "clip_01M9DJQPKAYC671Y68W93BKTAD",
-      "game": "Counter-Strike 2",
-      "passed": false,
-      "evidence": {
-        "start": 42.0,
-        "seconds": 19.0,
-        "end": 61.0,
-        "score": 32.007,
-        "gameplay_ratio": 0.8,
-        "gunfire_bins": 0,
-        "audio_bins": 3,
-        "gunfire_ratio": 0.0,
-        "mean_gunfire_score": 0.0003,
-        "longest_inactive_seconds": 19.0,
-        "passed": false
-      },
-      "window_start": 42.0,
-      "window_seconds": 19.0
-    },
-    {
-      "clip_id": "clip_01M9DJQP87MGGMSVTNZE7MX8EA",
-      "game": "Counter-Strike 2",
-      "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
-    },
-    {
-      "clip_id": "clip_01M9DJK9AE4Y8KGE6NKH706D2A",
-      "game": "Counter-Strike 2",
-      "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
-    },
-    {
-      "clip_id": "clip_01M9DJK8WHAASFQXTTDJCGQQR8",
-      "game": "Counter-Strike 2",
-      "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
-    },
-    {
-      "clip_id": "clip_01M9DJEVA79TGP85DP7A0MJH9V",
-      "game": "Counter-Strike 2",
-      "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
-    },
-    {
-      "clip_id": "clip_01M9DJE2257BNSPKMM11JTSJJM",
-      "game": "Counter-Strike 2",
-      "passed": false,
-      "evidence": {
-        "start": 79.005,
-        "seconds": 19.0,
-        "end": 98.005,
-        "score": 0.004,
-        "gameplay_ratio": 0.0,
-        "gunfire_bins": 0,
-        "audio_bins": 4,
-        "gunfire_ratio": 0.0,
-        "mean_gunfire_score": 0.0002,
-        "longest_inactive_seconds": 19.0,
-        "passed": false
-      },
-      "window_start": 79.005,
-      "window_seconds": 19.0
-    },
-    {
-      "clip_id": "clip_01M9DJCP9C230248C0BXXV3SYD",
-      "game": "Counter-Strike 2",
-      "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
-    },
-    {
-      "clip_id": "clip_01M9DJ401MZPBV03G1PQ2C866B",
-      "game": "Counter-Strike 2",
-      "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
-    },
-    {
-      "clip_id": "clip_01M9DJ3MAY1V6WE65C1WRP1AYE",
-      "game": "Counter-Strike 2",
-      "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
-    },
-    {
-      "clip_id": "clip_01M9FG2K4GZ502D7B3RQGCTDHZ",
-      "game": "Fortnite",
-      "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
-    },
-    {
-      "clip_id": "clip_01M9FG18Y1QDN7WJJJCG24KQGW",
-      "game": "Fortnite",
-      "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
-    },
-    {
-      "clip_id": "clip_01M9FFXGY2EVDJD173QHQ40YQK",
-      "game": "Fortnite",
-      "passed": false,
-      "evidence": {
-        "start": 42.0,
-        "seconds": 19.0,
-        "end": 61.0,
-        "score": 40.78,
-        "gameplay_ratio": 1.0,
-        "gunfire_bins": 0,
-        "audio_bins": 3,
-        "gunfire_ratio": 0.0,
-        "mean_gunfire_score": 0.039,
-        "longest_inactive_seconds": 19.0,
-        "passed": false
-      },
-      "window_start": 42.0,
-      "window_seconds": 19.0
-    },
-    {
-      "clip_id": "clip_01M9FFW72A1TJZKK4GKDR96GMV",
-      "game": "Fortnite",
-      "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
-    },
-    {
-      "clip_id": "clip_01M9FF30NKCDQKB7PCXTXSKF4R",
-      "game": "Fortnite",
-      "passed": false,
-      "evidence": {
-        "start": 12.0,
-        "seconds": 19.0,
-        "end": 31.0,
-        "score": 0.006,
-        "gameplay_ratio": 0.0,
-        "gunfire_bins": 0,
-        "audio_bins": 3,
-        "gunfire_ratio": 0.0,
-        "mean_gunfire_score": 0.0003,
-        "longest_inactive_seconds": 19.0,
-        "passed": false
-      },
-      "window_start": 12.0,
-      "window_seconds": 19.0
-    },
-    {
-      "clip_id": "clip_01M9FEYKRMDFVC169QG9HJMKSH",
-      "game": "Fortnite",
       "passed": false,
       "evidence": {
         "start": 6.0,
         "seconds": 19.0,
         "end": 25.0,
-        "score": 0.075,
-        "gameplay_ratio": 0.0,
+        "score": 40.028,
+        "gameplay_ratio": 1.0,
         "gunfire_bins": 0,
         "audio_bins": 3,
         "gunfire_ratio": 0.0,
-        "mean_gunfire_score": 0.0037,
+        "mean_gunfire_score": 0.0014,
         "longest_inactive_seconds": 19.0,
         "passed": false
       },
@@ -94863,7 +95343,167 @@
       "window_seconds": 19.0
     },
     {
-      "clip_id": "clip_01M9FEY3KZK5NCG5K3B0G8MGKY",
+      "clip_id": "clip_01M9DGVCH33D8YESH2Y6CJV96E",
+      "game": "Counter-Strike 2",
+      "passed": false,
+      "evidence": null,
+      "window_start": null,
+      "window_seconds": null
+    },
+    {
+      "clip_id": "clip_01M9DGV59JDQM2JZTS3NRVQQG9",
+      "game": "Counter-Strike 2",
+      "passed": true,
+      "evidence": {
+        "start": 18.0,
+        "seconds": 19.0,
+        "end": 37.0,
+        "score": 75.811,
+        "gameplay_ratio": 0.8,
+        "gunfire_bins": 3,
+        "audio_bins": 3,
+        "gunfire_ratio": 1.0,
+        "mean_gunfire_score": 0.1905,
+        "longest_inactive_seconds": 2.0,
+        "passed": true
+      },
+      "window_start": 18.0,
+      "window_seconds": 19.0
+    },
+    {
+      "clip_id": "clip_01M9DGS0J3DS3SKMQB5AJMB9P2",
+      "game": "Counter-Strike 2",
+      "passed": false,
+      "evidence": {
+        "start": 0.0,
+        "seconds": 19.0,
+        "end": 19.0,
+        "score": 52.223,
+        "gameplay_ratio": 0.6,
+        "gunfire_bins": 2,
+        "audio_bins": 3,
+        "gunfire_ratio": 0.667,
+        "mean_gunfire_score": 0.0778,
+        "longest_inactive_seconds": 5.0,
+        "passed": false
+      },
+      "window_start": 0.0,
+      "window_seconds": 19.0
+    },
+    {
+      "clip_id": "clip_01M9DGNTMPVYQJXXQS7X5WTX4B",
+      "game": "Counter-Strike 2",
+      "passed": false,
+      "evidence": {
+        "start": 18.0,
+        "seconds": 19.0,
+        "end": 37.0,
+        "score": 54.442,
+        "gameplay_ratio": 1.0,
+        "gunfire_bins": 1,
+        "audio_bins": 3,
+        "gunfire_ratio": 0.333,
+        "mean_gunfire_score": 0.0554,
+        "longest_inactive_seconds": 7.0,
+        "passed": false
+      },
+      "window_start": 18.0,
+      "window_seconds": 19.0
+    },
+    {
+      "clip_id": "clip_01M9DGM6F198JJ3G2BJHQ1X6H0",
+      "game": "Counter-Strike 2",
+      "passed": false,
+      "evidence": null,
+      "window_start": null,
+      "window_seconds": null
+    },
+    {
+      "clip_id": "clip_01M9DGF17P83CJXHGCYNH3KVEN",
+      "game": "Counter-Strike 2",
+      "passed": false,
+      "evidence": null,
+      "window_start": null,
+      "window_seconds": null
+    },
+    {
+      "clip_id": "clip_01M9DGC7NCT2SYR635QXTEDSKC",
+      "game": "Counter-Strike 2",
+      "passed": false,
+      "evidence": {
+        "start": 26.0,
+        "seconds": 19.0,
+        "end": 45.0,
+        "score": 40.898,
+        "gameplay_ratio": 1.0,
+        "gunfire_bins": 0,
+        "audio_bins": 3,
+        "gunfire_ratio": 0.0,
+        "mean_gunfire_score": 0.0449,
+        "longest_inactive_seconds": 19.0,
+        "passed": false
+      },
+      "window_start": 26.0,
+      "window_seconds": 19.0
+    },
+    {
+      "clip_id": "clip_01M9DGB68G6QZ4YS9VG5MP2K52",
+      "game": "Counter-Strike 2",
+      "passed": true,
+      "evidence": {
+        "start": 0.0,
+        "seconds": 25.0,
+        "end": 25.0,
+        "score": 59.738,
+        "gameplay_ratio": 0.846,
+        "gunfire_bins": 3,
+        "audio_bins": 5,
+        "gunfire_ratio": 0.6,
+        "mean_gunfire_score": 0.0946,
+        "longest_inactive_seconds": 5.0,
+        "passed": true
+      },
+      "window_start": 0.0,
+      "window_seconds": 25.0
+    },
+    {
+      "clip_id": "clip_01M9DG8VFASVAHR4YH3TARN0VJ",
+      "game": "Counter-Strike 2",
+      "passed": false,
+      "evidence": null,
+      "window_start": null,
+      "window_seconds": null
+    },
+    {
+      "clip_id": "clip_01M9DG4H16JDHHJ7P8ZZBMBH3A",
+      "game": "Counter-Strike 2",
+      "passed": false,
+      "evidence": null,
+      "window_start": null,
+      "window_seconds": null
+    },
+    {
+      "clip_id": "clip_01M9DG26EZSQ2B2KTCNZK1FA72",
+      "game": "Counter-Strike 2",
+      "passed": true,
+      "evidence": {
+        "start": 6.0,
+        "seconds": 25.0,
+        "end": 31.0,
+        "score": 78.972,
+        "gameplay_ratio": 0.846,
+        "gunfire_bins": 4,
+        "audio_bins": 4,
+        "gunfire_ratio": 1.0,
+        "mean_gunfire_score": 0.2563,
+        "longest_inactive_seconds": 4.0,
+        "passed": true
+      },
+      "window_start": 6.0,
+      "window_seconds": 25.0
+    },
+    {
+      "clip_id": "clip_01M9F9RPXED9AKXNEKERE4AHYS",
       "game": "Fortnite",
       "passed": false,
       "evidence": null,
@@ -94871,155 +95511,35 @@
       "window_seconds": null
     },
     {
-      "clip_id": "clip_01M9FEVES5B6R9T9T0AXG1YKW2",
+      "clip_id": "clip_01M9F9P65AE75BWD88ES026V16",
       "game": "Fortnite",
       "passed": false,
       "evidence": {
-        "start": 12.0,
+        "start": 78.0,
         "seconds": 19.0,
-        "end": 31.0,
-        "score": 0.009,
-        "gameplay_ratio": 0.0,
-        "gunfire_bins": 0,
-        "audio_bins": 3,
-        "gunfire_ratio": 0.0,
-        "mean_gunfire_score": 0.0004,
-        "longest_inactive_seconds": 19.0,
-        "passed": false
-      },
-      "window_start": 12.0,
-      "window_seconds": 19.0
-    },
-    {
-      "clip_id": "clip_01M9FETBE2ET382G1NZYCYSCSM",
-      "game": "Fortnite",
-      "passed": false,
-      "evidence": {
-        "start": 42.0,
-        "seconds": 19.0,
-        "end": 61.0,
-        "score": 0.007,
-        "gameplay_ratio": 0.0,
-        "gunfire_bins": 0,
-        "audio_bins": 3,
-        "gunfire_ratio": 0.0,
-        "mean_gunfire_score": 0.0004,
-        "longest_inactive_seconds": 19.0,
-        "passed": false
-      },
-      "window_start": 42.0,
-      "window_seconds": 19.0
-    },
-    {
-      "clip_id": "clip_01M9FEK39CM3G31JPMHEESE3Z0",
-      "game": "Fortnite",
-      "passed": false,
-      "evidence": {
-        "start": 22.0,
-        "seconds": 19.0,
-        "end": 41.0,
-        "score": 0.01,
-        "gameplay_ratio": 0.0,
-        "gunfire_bins": 0,
-        "audio_bins": 3,
-        "gunfire_ratio": 0.0,
-        "mean_gunfire_score": 0.0005,
-        "longest_inactive_seconds": 19.0,
-        "passed": false
-      },
-      "window_start": 22.0,
-      "window_seconds": 19.0
-    },
-    {
-      "clip_id": "clip_01M9FEGNMYA53CW95NR3HW5923",
-      "game": "Fortnite",
-      "passed": false,
-      "evidence": {
-        "start": 68.0,
-        "seconds": 19.0,
-        "end": 87.0,
-        "score": 54.531,
+        "end": 97.0,
+        "score": 68.959,
         "gameplay_ratio": 1.0,
-        "gunfire_bins": 1,
+        "gunfire_bins": 2,
         "audio_bins": 3,
-        "gunfire_ratio": 0.333,
-        "mean_gunfire_score": 0.0599,
-        "longest_inactive_seconds": 12.0,
+        "gunfire_ratio": 0.667,
+        "mean_gunfire_score": 0.1146,
+        "longest_inactive_seconds": 7.0,
         "passed": false
       },
-      "window_start": 68.0,
+      "window_start": 78.0,
       "window_seconds": 19.0
     },
     {
-      "clip_id": "clip_01M9FEC0VT3G4C2VYQQ8CX8G43",
+      "clip_id": "clip_01M9F9H9V4RNEKE2M46D60AM8D",
       "game": "Fortnite",
       "passed": false,
       "evidence": {
-        "start": 69.02,
+        "start": 52.0,
         "seconds": 19.0,
-        "end": 88.02,
-        "score": 0.005,
-        "gameplay_ratio": 0.0,
-        "gunfire_bins": 0,
-        "audio_bins": 4,
-        "gunfire_ratio": 0.0,
-        "mean_gunfire_score": 0.0003,
-        "longest_inactive_seconds": 19.0,
-        "passed": false
-      },
-      "window_start": 69.02,
-      "window_seconds": 19.0
-    },
-    {
-      "clip_id": "clip_01M9FEB4EW2QHN2RDYCNTAAMFS",
-      "game": "Fortnite",
-      "passed": false,
-      "evidence": {
-        "start": 16.0,
-        "seconds": 19.0,
-        "end": 35.0,
-        "score": 0.019,
-        "gameplay_ratio": 0.0,
-        "gunfire_bins": 0,
-        "audio_bins": 3,
-        "gunfire_ratio": 0.0,
-        "mean_gunfire_score": 0.0009,
-        "longest_inactive_seconds": 19.0,
-        "passed": false
-      },
-      "window_start": 16.0,
-      "window_seconds": 19.0
-    },
-    {
-      "clip_id": "clip_01M9FE926DM2166HN5WYCG0A54",
-      "game": "Fortnite",
-      "passed": false,
-      "evidence": {
-        "start": 33.01,
-        "seconds": 19.0,
-        "end": 52.01,
-        "score": 0.004,
-        "gameplay_ratio": 0.0,
-        "gunfire_bins": 0,
-        "audio_bins": 4,
-        "gunfire_ratio": 0.0,
-        "mean_gunfire_score": 0.0002,
-        "longest_inactive_seconds": 19.0,
-        "passed": false
-      },
-      "window_start": 33.01,
-      "window_seconds": 19.0
-    },
-    {
-      "clip_id": "clip_01M9FE5E0MSVHQFEEP02C6AHQP",
-      "game": "Fortnite",
-      "passed": false,
-      "evidence": {
-        "start": 46.0,
-        "seconds": 19.0,
-        "end": 65.0,
-        "score": 0.014,
-        "gameplay_ratio": 0.0,
+        "end": 71.0,
+        "score": 20.014,
+        "gameplay_ratio": 0.5,
         "gunfire_bins": 0,
         "audio_bins": 3,
         "gunfire_ratio": 0.0,
@@ -95027,47 +95547,23 @@
         "longest_inactive_seconds": 19.0,
         "passed": false
       },
-      "window_start": 46.0,
+      "window_start": 52.0,
       "window_seconds": 19.0
     },
     {
-      "clip_id": "clip_01M9FE2KWNEHTQNT2QWJE2M63N",
-      "game": "Fortnite",
-      "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
-    },
-    {
-      "clip_id": "clip_01M9FDY4NVBD8QTEYGMVWGFMZ0",
-      "game": "Fortnite",
-      "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
-    },
-    {
-      "clip_id": "clip_01M9FDMXV7MVRRA5Z2TDVXZV5V",
-      "game": "Fortnite",
-      "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
-    },
-    {
-      "clip_id": "clip_01M9FDKSBFE52X804180M80HK5",
+      "clip_id": "clip_01M9F9EE4REE8CRG5Q680ED8SA",
       "game": "Fortnite",
       "passed": false,
       "evidence": {
         "start": 0.0,
         "seconds": 19.0,
         "end": 19.0,
-        "score": 0.012,
-        "gameplay_ratio": 0.0,
+        "score": 16.01,
+        "gameplay_ratio": 0.4,
         "gunfire_bins": 0,
         "audio_bins": 3,
         "gunfire_ratio": 0.0,
-        "mean_gunfire_score": 0.0006,
+        "mean_gunfire_score": 0.0005,
         "longest_inactive_seconds": 19.0,
         "passed": false
       },
@@ -95075,7 +95571,7 @@
       "window_seconds": 19.0
     },
     {
-      "clip_id": "clip_01M9FDJEKWCZ15DZ13NKSPPX8D",
+      "clip_id": "clip_01M9F9D6AZPCMW166XRN2PWD58",
       "game": "Fortnite",
       "passed": false,
       "evidence": null,
@@ -95083,7 +95579,7 @@
       "window_seconds": null
     },
     {
-      "clip_id": "clip_01M85EZGMKJ24HE785800XAA71",
+      "clip_id": "clip_01M9F9AHKEVJDDMK5M47NT9NTX",
       "game": "Fortnite",
       "passed": false,
       "evidence": null,
@@ -95091,7 +95587,7 @@
       "window_seconds": null
     },
     {
-      "clip_id": "clip_01M85H9H5CA5XXE7CXQW2J4DW2",
+      "clip_id": "clip_01M9F98GMHAF6R8SPTJ6C4GCBH",
       "game": "Fortnite",
       "passed": false,
       "evidence": null,
@@ -95099,27 +95595,79 @@
       "window_seconds": null
     },
     {
-      "clip_id": "clip_01M85HXPHKXGJA943F8V5VPJG6",
+      "clip_id": "clip_01M9F97FCJ0CZBT9WT1GF2C4EH",
+      "game": "Fortnite",
+      "passed": false,
+      "evidence": null,
+      "window_start": null,
+      "window_seconds": null
+    },
+    {
+      "clip_id": "clip_01M9F810JS151D1T5WCMMH1AES",
+      "game": "Fortnite",
+      "passed": false,
+      "evidence": null,
+      "window_start": null,
+      "window_seconds": null
+    },
+    {
+      "clip_id": "clip_01M9F7F85CJ3J7KWXXZYHSJ9HD",
+      "game": "Fortnite",
+      "passed": false,
+      "evidence": null,
+      "window_start": null,
+      "window_seconds": null
+    },
+    {
+      "clip_id": "clip_01M9F7CA0QZS89Y4Q26328N0EA",
+      "game": "Fortnite",
+      "passed": false,
+      "evidence": null,
+      "window_start": null,
+      "window_seconds": null
+    },
+    {
+      "clip_id": "clip_01M9F75D7VPJ7FXNKNPR6VXNVB",
       "game": "Fortnite",
       "passed": false,
       "evidence": {
-        "start": 2.0,
+        "start": 12.0,
         "seconds": 19.0,
-        "end": 21.0,
-        "score": 36.121,
-        "gameplay_ratio": 0.9,
-        "gunfire_bins": 0,
+        "end": 31.0,
+        "score": 55.253,
+        "gameplay_ratio": 1.0,
+        "gunfire_bins": 1,
         "audio_bins": 3,
-        "gunfire_ratio": 0.0,
-        "mean_gunfire_score": 0.0061,
-        "longest_inactive_seconds": 19.0,
+        "gunfire_ratio": 0.333,
+        "mean_gunfire_score": 0.096,
+        "longest_inactive_seconds": 11.0,
         "passed": false
       },
-      "window_start": 2.0,
+      "window_start": 12.0,
       "window_seconds": 19.0
     },
     {
-      "clip_id": "clip_01M85HW0DS8FMZTYRFCPNHG3ZN",
+      "clip_id": "clip_01M9F6QG5DBSKCYDEQQ77CW21X",
+      "game": "Fortnite",
+      "passed": false,
+      "evidence": {
+        "start": 36.0,
+        "seconds": 19.0,
+        "end": 55.0,
+        "score": 40.19,
+        "gameplay_ratio": 1.0,
+        "gunfire_bins": 0,
+        "audio_bins": 3,
+        "gunfire_ratio": 0.0,
+        "mean_gunfire_score": 0.0095,
+        "longest_inactive_seconds": 19.0,
+        "passed": false
+      },
+      "window_start": 36.0,
+      "window_seconds": 19.0
+    },
+    {
+      "clip_id": "clip_01M9F6PN63C5PD9WB63QR89ECQ",
       "game": "Fortnite",
       "passed": false,
       "evidence": null,
@@ -95127,76 +95675,212 @@
       "window_seconds": null
     },
     {
-      "clip_id": "clip_01M85G2PCKE9Y1TF80X5XYSSHV",
+      "clip_id": "clip_01M9F6KM95E1QBN3FAAB1XZ23D",
       "game": "Fortnite",
+      "passed": false,
+      "evidence": {
+        "start": 42.0,
+        "seconds": 19.0,
+        "end": 61.0,
+        "score": 40.521,
+        "gameplay_ratio": 1.0,
+        "gunfire_bins": 0,
+        "audio_bins": 3,
+        "gunfire_ratio": 0.0,
+        "mean_gunfire_score": 0.0261,
+        "longest_inactive_seconds": 19.0,
+        "passed": false
+      },
+      "window_start": 42.0,
+      "window_seconds": 19.0
+    },
+    {
+      "clip_id": "clip_01M9VSNN13N69EDGWXPSQCVP2B",
+      "game": "Apex Legends",
+      "passed": true,
+      "evidence": {
+        "start": 30.0,
+        "seconds": 19.0,
+        "end": 49.0,
+        "score": 83.493,
+        "gameplay_ratio": 1.0,
+        "gunfire_bins": 3,
+        "audio_bins": 3,
+        "gunfire_ratio": 1.0,
+        "mean_gunfire_score": 0.1747,
+        "longest_inactive_seconds": 4.0,
+        "passed": true
+      },
+      "window_start": 30.0,
+      "window_seconds": 19.0
+    },
+    {
+      "clip_id": "clip_01M9VQQ15AHHQ4PAWEG2Y3SV88",
+      "game": "Apex Legends",
+      "passed": true,
+      "evidence": {
+        "start": 10.0,
+        "seconds": 19.0,
+        "end": 29.0,
+        "score": 85.846,
+        "gameplay_ratio": 1.0,
+        "gunfire_bins": 3,
+        "audio_bins": 3,
+        "gunfire_ratio": 1.0,
+        "mean_gunfire_score": 0.2923,
+        "longest_inactive_seconds": 4.0,
+        "passed": true
+      },
+      "window_start": 10.0,
+      "window_seconds": 19.0
+    },
+    {
+      "clip_id": "clip_01M9VNRQ53MDEX8VW5K14H87N0",
+      "game": "Apex Legends",
       "passed": false,
       "evidence": null,
       "window_start": null,
       "window_seconds": null
     },
     {
-      "clip_id": "clip_01M85JKQSEC6FAT5SYGJGYCCM4",
-      "game": "Fortnite",
+      "clip_id": "clip_01M9VA3S48H3TN4RY76DWRRBQE",
+      "game": "Apex Legends",
+      "passed": true,
+      "evidence": {
+        "start": 12.0,
+        "seconds": 25.0,
+        "end": 37.0,
+        "score": 78.093,
+        "gameplay_ratio": 0.846,
+        "gunfire_bins": 4,
+        "audio_bins": 4,
+        "gunfire_ratio": 1.0,
+        "mean_gunfire_score": 0.2123,
+        "longest_inactive_seconds": 3.0,
+        "passed": true
+      },
+      "window_start": 12.0,
+      "window_seconds": 25.0
+    },
+    {
+      "clip_id": "clip_01M9V9MM4498PZ788N4TQQZFM9",
+      "game": "Apex Legends",
       "passed": false,
       "evidence": null,
       "window_start": null,
       "window_seconds": null
     },
     {
-      "clip_id": "clip_01M85EMC7HARSQPPWN4JF1EM8P",
-      "game": "Fortnite",
+      "clip_id": "clip_01M9V9GPDP18VCBEPY4HTE0717",
+      "game": "Apex Legends",
       "passed": false,
       "evidence": null,
       "window_start": null,
       "window_seconds": null
     },
     {
-      "clip_id": "clip_01M85GSXGX6G9NW52M3264T01S",
-      "game": "Fortnite",
+      "clip_id": "clip_01M9V8HPH3QVVEYCSTM49N7NXA",
+      "game": "Apex Legends",
       "passed": false,
       "evidence": null,
       "window_start": null,
       "window_seconds": null
     },
     {
-      "clip_id": "clip_01M85FJYSRF61ZVC3RQ2P1JK21",
-      "game": "Fortnite",
+      "clip_id": "clip_01M9V6JPMRTT3YRNJDKSNR6EYZ",
+      "game": "Apex Legends",
+      "passed": false,
+      "evidence": {
+        "start": 42.0,
+        "seconds": 25.0,
+        "end": 67.0,
+        "score": 52.877,
+        "gameplay_ratio": 0.769,
+        "gunfire_bins": 2,
+        "audio_bins": 4,
+        "gunfire_ratio": 0.5,
+        "mean_gunfire_score": 0.1054,
+        "longest_inactive_seconds": 10.0,
+        "passed": false
+      },
+      "window_start": 42.0,
+      "window_seconds": 25.0
+    },
+    {
+      "clip_id": "clip_01M9V5HVKENYNA7SKW7JB4RF9B",
+      "game": "Apex Legends",
       "passed": false,
       "evidence": null,
       "window_start": null,
       "window_seconds": null
     },
     {
-      "clip_id": "clip_01M85JHVBNC2M8V0MM97467MCS",
-      "game": "Fortnite",
+      "clip_id": "clip_01M9V5B29HMA2XZTDPEM8193CG",
+      "game": "Apex Legends",
       "passed": false,
       "evidence": null,
       "window_start": null,
       "window_seconds": null
     },
     {
-      "clip_id": "clip_01M85FH42Z4V8K4R5ZE3TPZG4R",
-      "game": "Fortnite",
+      "clip_id": "clip_01M8BD2A7JJ490KZWWSPWP57JM",
+      "game": "Apex Legends",
       "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
+      "evidence": {
+        "start": 12.0,
+        "seconds": 25.0,
+        "end": 37.0,
+        "score": 34.035,
+        "gameplay_ratio": 0.0,
+        "gunfire_bins": 3,
+        "audio_bins": 4,
+        "gunfire_ratio": 0.75,
+        "mean_gunfire_score": 0.2018,
+        "longest_inactive_seconds": 5.0,
+        "passed": false
+      },
+      "window_start": 12.0,
+      "window_seconds": 25.0
     },
     {
-      "clip_id": "clip_01M85EWM9GRDN9BXAR1XCFW0ND",
-      "game": "Fortnite",
+      "clip_id": "clip_01M8A61BQQGRBY44J07RRB7Q6D",
+      "game": "Apex Legends",
       "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
+      "evidence": {
+        "start": 0.0,
+        "seconds": 19.0,
+        "end": 19.0,
+        "score": 67.61,
+        "gameplay_ratio": 0.6,
+        "gunfire_bins": 3,
+        "audio_bins": 3,
+        "gunfire_ratio": 1.0,
+        "mean_gunfire_score": 0.1805,
+        "longest_inactive_seconds": 4.0,
+        "passed": false
+      },
+      "window_start": 0.0,
+      "window_seconds": 19.0
     },
     {
-      "clip_id": "clip_01M85ESSFSKWNSS8YTDCE7FV24",
-      "game": "Fortnite",
+      "clip_id": "clip_01M8CCCNKRWY6QBJAWE3AQGP7Q",
+      "game": "Apex Legends",
       "passed": false,
-      "evidence": null,
-      "window_start": null,
-      "window_seconds": null
+      "evidence": {
+        "start": 0.0,
+        "seconds": 19.0,
+        "end": 19.0,
+        "score": 4.005,
+        "gameplay_ratio": 0.1,
+        "gunfire_bins": 0,
+        "audio_bins": 3,
+        "gunfire_ratio": 0.0,
+        "mean_gunfire_score": 0.0003,
+        "longest_inactive_seconds": 19.0,
+        "passed": false
+      },
+      "window_start": 0.0,
+      "window_seconds": 19.0
     }
   ]
 }
